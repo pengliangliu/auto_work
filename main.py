@@ -44,7 +44,7 @@ class ImageViewer(QMainWindow):
                 config = json.load(f)
                 self.current_row = config.get("current_row", 0)
         except FileNotFoundError:
-            self.current_row = config.get("current_row", 0)
+            self.current_row = 0
 
     def save_current_row(self):
         config = {"current_row": self.current_row}
